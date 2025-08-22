@@ -1,0 +1,67 @@
+CS 250 Final Project: Sprint Review and Retrospective
+Yarits D. Irizarry Ramos
+Southern New Hampshire University
+CS 250 Software Development Lifecycle
+Prof. Vianelis Martinez
+August 14, 2025
+
+---
+CS 250 Final Project: Sprint Review and Retrospective
+
+Introduction
+As the Scrum Master for the SNHU Travel application development team at ChadaTech, I led a project using a Scrum-Agile methodology to deliver an innovative travel agency application. This retrospective summarizes the roles played by team members, the completion of user stories, handling interruptions, communication effectiveness, organizational tools, and the overall assessment of the Agile process.
+
+Applying Roles
+During the SNHU Travel project, the Scrum-Agile team included the following roles:
+- Product Owner: Defined project requirements, prioritized the product backlog, and clarified user stories. Their clear direction helped us focus on critical features, such as booking workflows and client management tools.
+- Scrum Master (my role): Facilitated daily standups, sprint planning, and retrospective meetings. Ensured that blockers were addressed promptly, enabling smooth workflow.
+- Development Team: Comprised of frontend, backend, and QA developers. They collaboratively implemented features, conducted testing, and delivered working increments each sprint.
+
+For example, when implementing the client loyalty feature, the Product Owner clarified the requirements, and the development team divided the tasks efficiently. My facilitation ensured that the team remained on track and obstacles were quickly removed, resulting in the timely completion of the feature.
+
+Completing User Stories
+Using a Scrum-Agile approach, user stories were broken down into manageable increments. Each sprint focused on delivering a subset of user stories, allowing continuous progress and feedback.
+- Example: The user story “As a client, I want to filter available trips by destination and price so I can find suitable options quickly” was split into frontend filtering, backend query handling, and database indexing tasks.
+- Iterative reviews and daily standups ensured that each component met acceptance criteria. By the end of the sprint, the story was fully tested and deployed, demonstrating how Agile facilitated incremental completion.
+
+Handling Interruptions
+During development, ChadaTech introduced a sudden request to add a multi-currency payment feature to the application.
+- Agile methodology allowed the team to re-prioritize the backlog without derailing the sprint.
+- Through sprint planning and backlog grooming, we added this feature as a high-priority item while continuing other tasks, illustrating Agile’s flexibility in handling changing requirements.
+
+Communication
+Effective communication was critical for team success. Examples of communication include:
+- Daily Standups: Team members shared progress and blockers, allowing quick problem-solving.
+- Slack Updates: I sent concise updates regarding sprint goals and changes, which ensured alignment.
+- Sprint Review Meetings: Facilitated transparent feedback sessions with stakeholders.
+
+These methods encouraged collaboration, ensured clarity, and maintained team cohesion throughout development.
+
+Organizational Tools
+We utilized several organizational tools and Scrum principles:
+- Jira: Tracked user stories, tasks, and sprint progress.
+- Confluence: Documented project decisions and technical details.
+- Scrum Events: Daily standups, sprint planning, reviews, and retrospectives kept the team aligned.
+
+These tools enabled us to visualize progress, prioritize effectively, and maintain accountability, contributing to successful project completion.
+
+Evaluating Agile Process
+The Scrum-Agile approach had several pros and cons for the SNHU Travel project:
+- Pros:
+  - High adaptability to changing requirements.
+  - Frequent delivery of functional features.
+  - Enhanced team collaboration and transparency.
+- Cons:
+  - Requires significant commitment from team members.
+  - Less predictability for long-term planning compared to waterfall.
+
+Overall, Scrum-Agile proved to be the best approach for this project, given the need for iterative development, continuous feedback, and adaptability to evolving client needs.
+
+Conclusion
+The transition to a Scrum-Agile methodology provided measurable benefits for the SNHU Travel application project. Clear roles, effective communication, structured sprints, and flexible handling of interruptions all contributed to a successful project outcome. These lessons can guide ChadaTech in adopting Agile methodologies across other teams.
+
+References (APA 7th Edition)
+1. Schwaber, K., & Sutherland, J. (2020). The Scrum Guide. Scrum.org.
+2. Highsmith, J. (2019). Agile Project Management: Creating Innovative Products. Addison-Wesley.
+3. Rubin, K. S. (2019). Essential Scrum: A Practical Guide to the Most Popular Agile Process. Addison-Wesley.
+4. Project Management Institute. (2021). Agile Practice Guide. PMI.
